@@ -1,0 +1,10 @@
+# Containerized Open Source Probo.CI Server
+The construction of an open source Probo.CI server within a Docker container.
+
+Here is the beginning instructions for configuring your own Probo.CI open source container-based server that you can run easily on your own hardware using the Docker container system. Check back here regularly for updates.
+
+The goal of this project is to have a fully functional Open Source Probo.CI container with a companion Drupal 8 based portal container for administering and looking at builds in the system.
+
+#### Table of Contents
+  1. The Value of Persistent Data
+  2. Changelog
