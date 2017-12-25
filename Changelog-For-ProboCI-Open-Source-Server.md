@@ -1,5 +1,3 @@
-# Changelog For ProboCI Open Source Server
-
 #### Last Updated: December 25, 2017
 
 v.05 - December 25, 2017
