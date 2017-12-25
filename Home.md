@@ -7,4 +7,4 @@ The goal of this project is to have a fully functional Open Source Probo.CI cont
 
 #### Table of Contents
   1. The Importance of Persistent Data in Docker
-  2. [[Changelog-For-ProboCI-Open-Source-Server]]
+  2. [[Changelog|Changelog-For-ProboCI-Open-Source-Server]]
