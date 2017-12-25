@@ -4,7 +4,7 @@ Disclaimer: Because this project is still relatively young, it is possible that 
 
 In your docker-container.yml file you will want to mount a directory to contain your database, data file, and assets (if you are not storing on AmazonS3). Mine looks something like this:
 
-```
+```yaml
 volumes:
   -  /var/run/docker.sock:/var/run/docker.sock  
   - ./probo-data:/opt/probo/data
@@ -12,7 +12,7 @@ volumes:
 
 As it stands, there are four areas which need to be made persistent within Probo. This includes the container manager database file, the asset receiver files, the asset receiver database of file, and the storage directory for loom data files. I currently have these configured in my docker-container.yml file as:
 
-```
+```yaml
 environment:
   PROBO_DATA_DIRECTORY: /opt/probo/data/database/container-manager-data
   ASSET_RECEIVER_DATABASE_DIRECTORY: /opt/probo/data/databases/asset-receiver
