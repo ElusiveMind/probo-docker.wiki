@@ -6,5 +6,5 @@ Here is the beginning instructions for configuring your own Probo.CI open source
 The goal of this project is to have a fully functional Open Source Probo.CI container with a companion Drupal 8 based portal container for administering and looking at builds in the system.
 
 #### Table of Contents
-  1. The Value of Persistent Data
-  2. Changelog
+  1. The Importance of Persistent Data in Docker
+  2. [[Changelog-For-ProboCI-Open-Source-Server]]
