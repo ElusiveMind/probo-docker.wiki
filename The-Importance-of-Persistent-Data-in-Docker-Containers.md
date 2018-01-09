@@ -14,6 +14,7 @@ As it stands, there are four areas which need to be made persistent within Probo
 
 ```yaml
 environment:
+  PROBO_LOGGING_DIR: /opt/probo/data/logs
   PROBO_DATA_DIRECTORY: /opt/probo/data/database/container-manager-data
   ASSET_RECEIVER_DATABASE_DIRECTORY: /opt/probo/data/databases/asset-receiver
   FILE_DATA_DIRECTORY: /opt/probo/probo-asset-receiver/files
