@@ -1,11 +1,21 @@
-Please note that this file can also be seen on the WIKI page for this project at:  
-https://github.com/ElusiveMind/probo-docker/wiki/Changelog-For-ProboCI-Open-Source-Server
+#### Last Updated: January 9, 2018
 
-#### Last Updated: January 6, 2018
+v.12 - January 9, 2018
+  - Convert logging path to environment variable which can be set in docker call or docker-compose.
+  - Clean up of environment variable names to be in line with daemon names.
+  - Allow for configuratiion of logging mode (on/off)
+
+v.11 - January 8, 2018
+  - Modified forked probo to provide only data we need to Drupal. Data pushed to Rest API (Drupal) if configured.
+
+v.10 - January 7, 2018
+  - Optimization of container by removing unnecessary packages from being installed
+  - Change to the forked version of probo which provides status updates to Drupal's dashboard module.
 
 v.09 - January 6, 2018
   - Removed default.yaml file so that default tokens would not be included in configuration.
   - Fixed remaining formatting bug with Loom tokens. Tokens now confirmed working with Loom.
+  - Allow the proxy port to be configurable.
 
 v.08 - January 1, 2018
   - Worked on token system with loom. No token configuration if no token set in configuration.
