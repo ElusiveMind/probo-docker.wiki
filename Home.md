@@ -9,5 +9,5 @@ The goal of this project is to have a fully functional Open Source Probo.CI cont
 1. [[Changelog|Changelog-For-ProboCI-Open-Source-Server]]
 2. [[Probo Configuration Environment Variables|Configuration-Environment-Variables]]
 3. [[The Importance of Persistent Data in Docker Containers|The-Importance-of-Persistent-Data-in-Docker-Containers]]
-4. [[Docker Hub Image|https://hub.docker.com/r/mbagnall/probo/builds/]]
+4. [[Docker Hub Image|https://hub.docker.com/r/mbagnall/probo/]]
 5. [[Example docker-compose.yml File|Example-docker-compose.yml-file]]
