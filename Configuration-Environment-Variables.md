@@ -65,6 +65,7 @@ The GitLab client key configured in your GitLab application.
 
 **GITLAB_CLIENT_SECRET**  
 _Default: null_  
+The GitLab client secret key configured in your GitLab application.  
 
 **GITHUB_API_TOKEN**  
 _Default: personal token here_  
@@ -87,11 +88,11 @@ _Default: null_
 
 **PROBO_BUILD_URL**  
 _Default: http://{{buildId}}.example.com:3050/_  
-URL template string for viewing each build. {{buildId}} expands to the id of the build.  
+URL template string for viewing each build. {{buildId}} expands to the id of the build. Must include the port number if not using a standard port number (port 80).  
 
 **PROXY_CACHE_ENABLED**  
 _Default: true_  
-Enable a caching mechanism for the proxy server. This will cache items locally for the proxy.  
+Enable a caching mechanism for the proxy server. This will cache items locally for the proxy and result in better performance.  
 
 **PROXY_CACHE_MAX**  
 _Default: 500_  
