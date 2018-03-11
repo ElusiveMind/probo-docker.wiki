@@ -1,4 +1,7 @@
-#### Last Updated: January 14, 2018
+#### Last Updated: March 11, 2018
+
+v.16 - March 11, 2018
+  - Corrected inconsistent environment variable naming in yml files.
 
 v.14 - January 14, 2018
   - Optimization of Dockerfile to reduce the overall size of the image. Remove a bunch of redundant commands.
