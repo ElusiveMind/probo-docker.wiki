@@ -7,13 +7,16 @@ services:
   probo:
     image: mbagnall/probo
     container_name: OSProboCI-Docker
+    depends_on:
+      - zookeeper
+      - kafka
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock
       - ./probo-data:/opt/probo/data
     ports:
       - "3012:3012"
-      - "3060:3060"
       - "3050:3050"
+      - "3060:3060"
       - "3070:3070"
     environment:
       # Default Probo Configuration Options
@@ -23,6 +26,7 @@ services:
       ASSET_RECEIVER_URL: 'http://example.com:3070'
       PROBO_BUILD_URL: 'http://{{buildId}}.example.com:3050/'
       SERVICE_ENDPOINT_URL: 'http://www.example.com/probo-api/service-endpoint.json'
+      BYPASS_TIMEOUT: '1'
       # GitHub Configuration Options
       USE_GITHUB: 0
       GITHUB_WEBHOOK_PATH: '/github-webhook'
@@ -53,6 +57,7 @@ services:
       # Loom Configuration Options
       LOOM_SERVER_TOKEN: ''
       LOOM_EVENT_API_URL: ''
+      CREATE_LOOM_TASK_LOGS: 1
       # Reaper Configuration Options
       REAPER_DRY_RUN: 'true'
       REAPER_OUTPUT_FORMAT: text
@@ -64,15 +69,16 @@ services:
       PROXY_CACHE_MAX: 500
       PROXY_CACHE_MAX_AGE: 5m
       PROXY_SERVER_TIMEOUT: 10m
+      REDIRECT_URL: ''
     restart: always
 
   zookeeper:
     image: zookeeper:3.3.6
-    restart: always
     hostname: zookeeper
     container_name: OSProboCI-zookeeper
     ports:
       - "2181:2181"
+    restart: always
 
   kafka:
     image: wurstmeister/kafka:1.0.0
@@ -86,4 +92,6 @@ services:
       - zookeeper
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock
+    restart: always
+
 ```
