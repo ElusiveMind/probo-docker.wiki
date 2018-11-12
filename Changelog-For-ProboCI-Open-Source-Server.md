@@ -1,4 +1,17 @@
-#### Last Updated: March 11, 2018
+#### Last Updated: November 11, 2018
+
+v.18 - November 11, 2018
+  - Added the BYPASS_TIMEOUT variable to prevent builds from being torn down on a timeout.
+  - Added support for custom mbagnall images.
+    - MailCatcher support
+    - PostgreSQL support
+    - Memcached support
+  - Fix issues with loom configuration files and logging.
+  - Added a flag which sill suppress loom logs on configuration.
+  - Fix SOLR startup commands.
+
+v.17 - June 13, 2018
+  - Updated to pull in the latest updates from the probo project for the Drupal plugin.
 
 v.16 - March 11, 2018
   - Corrected inconsistent environment variable naming in yml files.
