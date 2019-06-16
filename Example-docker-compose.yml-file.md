@@ -15,6 +15,8 @@ services:
       - ./probo-data:/opt/probo/data
     ports:
       - "3012:3012"
+      - "3013:3013"
+      - "3014:3014"
       - "3050:3050"
       - "3060:3060"
       - "3070:3070"
@@ -29,9 +31,9 @@ services:
       BYPASS_TIMEOUT: '1'
       # GitHub Configuration Options
       USE_GITHUB: 0
+      GITHUB_API_TOKEN: 'personal token here'
       GITHUB_WEBHOOK_PATH: '/github-webhook'
       GITHUB_WEBHOOK_SECRET: 'CHANGE-ME'
-      GITHUB_API_TOKEN: 'personal token here'
       # Bitbucket Handler Variables
       USE_BITBUCKET: 1
       BB_WEBHOOK_URL: '/bitbucket-webhook'
@@ -41,9 +43,10 @@ services:
       BB_REFRESH_TOKEN: ''
       # Gitlab Configuration Options
       USE_GITLAB: 0
-      GITLAB_WEBHOOK_URL: '/gitlab-webhook'
       GITLAB_CLIENT_KEY: ''
       GITLAB_CLIENT_SECRET: ''
+      GITLAB_WEBHOOK_URL: '/gitlab-webhook'
+      GITLAB_WEBHOOK_SECRET: ''
       # Asset Receiver Variables
       FILE_STORAGE_PLUGIN: LocalFiles
       ENCRYPTION_CIPHER: aes-256-cbc
