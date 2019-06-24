@@ -45,6 +45,7 @@ services:
       USE_GITLAB: 0
       GITLAB_CLIENT_KEY: ''
       GITLAB_CLIENT_SECRET: ''
+      GITLAB_ACCERSS_TOKEN: ''
       GITLAB_WEBHOOK_URL: '/gitlab-webhook'
       GITLAB_WEBHOOK_SECRET: ''
       # Asset Receiver Variables
@@ -54,6 +55,8 @@ services:
       RECIPHERED_OUTPUT_DIR: ''
       ASSET_RECEIVER_TOKEN: ''
       UPLOADS_PAUSED: 'false'
+      # AWS Compatible Services Supported via Endpoint variable (ex. MinIO)
+      AWS_ENDPOINT: ''
       AWS_ACCESS_KEY_ID: ''
       AWS_SECRET_ACCESS_KEY: ''
       AWS_BUCKET: ''
@@ -84,7 +87,7 @@ services:
     restart: always
 
   kafka:
-    image: wurstmeister/kafka:1.0.0
+    image: wurstmeister/kafka:2.11-0.11.0.2
     container_name: OSProboCI-Kafka
     environment:
       KAFKA_ADVERTISED_LISTENERS: localhost
