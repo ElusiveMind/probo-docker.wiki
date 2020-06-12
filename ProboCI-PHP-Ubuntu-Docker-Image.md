@@ -1,4 +1,4 @@
-# Probo.CI Docker Images - 20.04 Family
+# OpenProbo.CI Docker Image
 
 The images built from this repository are developed specifically to be used as Docker images that run the builds for [OpenProbo.ci](https://openprobo.ci). These builds will be incorporated into a future release of [Probo.CI](https://probo.ci).
 
@@ -6,7 +6,7 @@ To use these on your OpenProbo stack, you must pull them prior to starting your 
 
 `docker pull mbagnall/probo-lamp:php`
 
-These are currently based on Ubuntu 20.04 images with the additional packages below installed. Versions and updates will come as the images are periodically rebuilt to allow for security and version patching. Follow those changes by periodically reviewing this ReadMe document here or on the [OpenProbo.CI](https://support.openprobo.ci) support and documentation pages.
+xVersions and updates will come as the images are periodically rebuilt to allow for security and version patching. Follow those changes by periodically reviewing this ReadMe document here or on the [OpenProbo.CI](https://support.openprobo.ci) support and documentation pages.
 
 ## Web Server Versions
 - Apache 2.4.29 (Default)
@@ -88,7 +88,7 @@ The following packages and tools have been installed to all Probo Images to allo
 |:-------|---------:|-|:---------|---------:|
 |bundler |2.1.4    | | composer | 1.10.6   |
 |cpanm   |1.7043   | | curl     | 7.58.0   |
-|drush   |8 (PHP 5.6, 7.0, 7.1 and 7.2| | drush | 10.2.2 (PHP 7.2, 7.3, and 7.4)|
+|drush   |8.3.5 (PHP 5.6, 7.0, 7.1 and 7.2| | drush | 10.2.2 (PHP 7.2, 7.3, and 7.4)|
 |git|2.17.1| | google-chrome-stable | 83.0.4103.97|
 |grunt-cli|1.3.2| |gulp-cli|2.3.0|
 |imagemagick|3.4.4| |lighthouse|6.0.0|
