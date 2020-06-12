@@ -1,5 +1,3 @@
-# OpenProbo.CI Docker Image
-
 The images built from this repository are developed specifically to be used as Docker images that run the builds for [OpenProbo.ci](https://openprobo.ci). These builds will be incorporated into a future release of [Probo.CI](https://probo.ci).
 
 To use these on your OpenProbo stack, you must pull them prior to starting your services. To pull the latest image, issue the following:
@@ -30,7 +28,7 @@ xVersions and updates will come as the images are periodically rebuilt to allow 
 
 ## PHP Versions Supported
 
-PHP is installed from the `ondrej/php` PPA repository, https://launchpad.net/~ondrej/+archive/ubuntu/php.
+PHP is installed from the `ondrej/php` [PPA repository](https://launchpad.net/~ondrej/+archive/ubuntu/php).
 
 - PHP 5.6 (Deprecated)
 - PHP 7.0
