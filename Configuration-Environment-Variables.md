@@ -46,13 +46,17 @@ A flag as to whether or not probo docker containers should timeout after a perio
 _Default: OSProboCI_  
 The name of your ProboCI instance. This will be used as part of the context build string viewable on your code repository status screen. This should be different for each probo server you run and should be custom set for your instance.  
 
+**COORDINATOR_API_URL**  
+_Default: http://localhost:3020_  
+THe URL of the coordinator api. If you are not running a coordinator receiver, then you can set this to the URL for the container manager (which it is by default). For more information on the Open Source Coordinator, visit [openprobo.ci](https://www.openprobo.ci)
+
 **CREATE_LOOM_TASK_LOG**  
 _Default: 0_  
 Determines whether individual logs for Probo loom tasks are created. Good for debugging, bad for production.  
 
 **ENCRYPTION_CIPHER**  
 _Default: aes-256-cbc_  
-Determines the cipher used to encrypt the assets. See https://www.openssl.org/docs/manmaster/apps/ciphers.html for options.  
+Determines the cipher used to encrypt the assets. See [OpenSSL Ciphers](https://www.openssl.org/docs/manmaster/apps/ciphers.html) for options.  
 
 **ENCRYPTION_PASSWORD**  
 _Default: password_  
@@ -145,9 +149,9 @@ _Default: null_
 _Default: null_  
 The URL to send people too when a build cannot be found or is in the process of being built. Also used for reaped builds. Sends query string at the end.  
 
-**SERVICE_ENDPOINT_URL**  
+**SERVICE_ENDPOINT_URL (deprecated)**  
 _Default: http://www.example.com/probo-api/service-endpoint.json_  
-An optional configuration for a URL to receive notification of service events. A JSON object will be sent to this URL with each build object containing information about the current build in process including tasks. This is designed specifically for use with the Drupal 8 module for the Probo Open Source Server available at: https://github.com/ElusiveMind/probo-drupal  
+An optional configuration for a URL to receive notification of service events. A JSON object will be sent to this URL with each build object containing information about the current build in process including tasks. This is designed specifically for use with the Drupal 9 module for [OpenProbo.ci](https://openprobo.ci)
 
 **UPLOADS_PAUSED**  
 _Default: null_  
