@@ -23,6 +23,7 @@ services:
     environment:
       # Default Probo Configuration Options
       PROBO_LOGGING: 1
+      COORDINATOR_API_URL: http://localhost:3020
       # Container Manager Variables
       CM_INSTANCE_NAME: 'OSProboCI'
       ASSET_RECEIVER_URL: 'http://example.com:3070'
@@ -31,9 +32,9 @@ services:
       BYPASS_TIMEOUT: '1'
       # GitHub Configuration Options
       USE_GITHUB: 0
-      GITHUB_API_TOKEN: 'personal token here'
       GITHUB_WEBHOOK_PATH: '/github-webhook'
       GITHUB_WEBHOOK_SECRET: 'CHANGE-ME'
+      GITHUB_API_TOKEN: 'personal token here'
       # Bitbucket Handler Variables
       USE_BITBUCKET: 1
       BB_WEBHOOK_URL: '/bitbucket-webhook'
@@ -43,11 +44,9 @@ services:
       BB_REFRESH_TOKEN: ''
       # Gitlab Configuration Options
       USE_GITLAB: 0
+      GITLAB_WEBHOOK_URL: '/gitlab-webhook'
       GITLAB_CLIENT_KEY: ''
       GITLAB_CLIENT_SECRET: ''
-      GITLAB_ACCERSS_TOKEN: ''
-      GITLAB_WEBHOOK_URL: '/gitlab-webhook'
-      GITLAB_WEBHOOK_SECRET: ''
       # Asset Receiver Variables
       FILE_STORAGE_PLUGIN: LocalFiles
       ENCRYPTION_CIPHER: aes-256-cbc
@@ -55,8 +54,6 @@ services:
       RECIPHERED_OUTPUT_DIR: ''
       ASSET_RECEIVER_TOKEN: ''
       UPLOADS_PAUSED: 'false'
-      # AWS Compatible Services Supported via Endpoint variable (ex. MinIO)
-      AWS_ENDPOINT: ''
       AWS_ACCESS_KEY_ID: ''
       AWS_SECRET_ACCESS_KEY: ''
       AWS_BUCKET: ''
@@ -76,7 +73,7 @@ services:
       PROXY_CACHE_MAX_AGE: 5m
       PROXY_SERVER_TIMEOUT: 10m
       REDIRECT_URL: ''
-    restart: always
+    restart: unless-stopped
 
   zookeeper:
     image: zookeeper:3.3.6
@@ -84,10 +81,10 @@ services:
     container_name: OSProboCI-zookeeper
     ports:
       - "2181:2181"
-    restart: always
+    restart: unless-stopped
 
   kafka:
-    image: wurstmeister/kafka:2.11-0.11.0.2
+    image: wurstmeister/kafka:1.0.0
     container_name: OSProboCI-Kafka
     environment:
       KAFKA_ADVERTISED_LISTENERS: localhost
@@ -98,6 +95,5 @@ services:
       - zookeeper
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock
-    restart: always
-
+    restart: unless-stopped
 ```
